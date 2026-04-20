@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spencer CHANG | 個人簡介 & 雲端互動</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .section-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 導航欄 -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">Spencer CHANG</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-indigo-600 transition">首頁</a>
+                <a href="#about" class="hover:text-indigo-600 transition">自我評價</a>
+                <a href="#awards" class="hover:text-indigo-600 transition">獲獎與證書</a>
+                <a href="#experience" class="hover:text-indigo-600 transition">社會實踐</a>
+                <a href="#contact" class="hover:text-indigo-600 transition text-indigo-700 font-bold">留言給我</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄區 (Hero Section) -->
+    <section id="home" class="pt-32 pb-20 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="w-32 h-32 bg-white rounded-full mx-auto mb-6 flex items-center justify-center text-4xl font-bold text-indigo-600 shadow-lg">
+                SC
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">你好，我是 Spencer CHANG</h1>
+            <p class="text-xl opacity-90 mb-8">來自澳門 | 田徑愛好者 | 吉他手 | 幼兒教育熱誠者</p>
+            <div class="flex flex-wrap justify-center gap-4 text-sm">
+                <span class="bg-white/20 px-4 py-2 rounded-full">出生日期：2008年9月20日</span>
+                <span class="bg-white/20 px-4 py-2 rounded-full">籍貫：中國澳門</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 自我評價 -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12 flex items-center justify-center text-indigo-600">
+                自我評價
+            </h2>
+            <p class="text-lg leading-relaxed text-gray-600 mb-8">
+                本人身心狀況良好，長期參與田徑運動，體能充沛，亦擅長吉他與電吉他演奏，具備優質樂感，適合幼兒音樂教學。個性開朗穩重，抗壓力強，善於溝通合作。
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                <div class="p-6 bg-indigo-50 rounded-2xl section-card border border-indigo-100">
+                    <h3 class="font-bold mb-2 text-indigo-700">多元才藝</h3>
+                    <p class="text-sm text-gray-500">精通吉他演奏，將音樂融入教學，帶動幼兒學習興趣。</p>
+                </div>
+                <div class="p-6 bg-indigo-50 rounded-2xl section-card border border-indigo-100">
+                    <h3 class="font-bold mb-2 text-indigo-700">體能充沛</h3>
+                    <p class="text-sm text-gray-500">田徑運動員背景，具備充足體力和耐心應對教育工作。</p>
+                </div>
+                <div class="p-6 bg-indigo-50 rounded-2xl section-card border border-indigo-100">
+                    <h3 class="font-bold mb-2 text-indigo-700">團隊協作</h3>
+                    <p class="text-sm text-gray-500">長期參與義工服務，具責任感與卓越的團隊合作精神。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 榮譽與證書 -->
+    <section id="awards" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+             <h2 class="text-3xl font-bold mb-12 text-center text-indigo-600">榮譽與證書</h2>
+             <div class="grid md:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold mb-4 border-b-2 border-indigo-200 pb-2">競賽獲獎</h3>
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-indigo-400">2025 氹仔坊眾學校校運會男子A組鉛球 第三名</div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-indigo-400">2024 澳門模型杯青年組 第二名</div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-indigo-400">2024 氹仔坊眾學校校運會男子B組4×100m 第二名</div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-indigo-400">2024 氹仔坊眾學校校運會男子B組鉛球 第三名</div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold mb-4 border-b-2 border-indigo-200 pb-2">實踐與成績</h3>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">2024-2025 氹仔坊眾學校義工服務獎</div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">2020 TOEFL Primary Step 2 成績證書</div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">2020 TOEFL Primary Step 2 閱讀 L3 / 聽力 L4</div>
+                </div>
+             </div>
+        </div>
+    </section>
+
+    <!-- 社會實踐 -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center text-indigo-600">社會實踐經歷</h2>
+            <div class="space-y-6">
+                <div class="flex gap-4 items-start">
+                    <div class="bg-indigo-600 text-white p-2 rounded-lg text-xs font-bold whitespace-nowrap">2025</div>
+                    <div>
+                        <h4 class="font-bold">曾兆榮診所實習</h4>
+                        <p class="text-sm text-gray-600">協助簡單護理及旁聽，提升溝通與專業觀察力。</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="bg-indigo-400 text-white p-2 rounded-lg text-xs font-bold whitespace-nowrap">2024</div>
+                    <div>
+                        <h4 class="font-bold">多元義工服務</h4>
+                        <p class="text-sm text-gray-600">參與工聯、利民會及澳門特奧會各類賣旗與嘉年華活動。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 雲端留言板 -->
+    <section id="contact" class="py-20 bg-indigo-50/50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center text-indigo-600">雲端留言板</h2>
+            
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-indigo-100 mb-12">
+                <h3 class="text-lg font-bold mb-4 text-indigo-800 text-center">留下您的鼓勵或建議</h3>
+                <div class="flex flex-col gap-4">
+                    <input id="userName" type="text" placeholder="您的姓名" class="p-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-indigo-400 outline-none">
+                    <textarea id="userMsg" rows="4" placeholder="請輸入留言內容..." class="p-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-indigo-400 outline-none"></textarea>
+                    <button id="sendBtn" class="bg-indigo-600 text-white font-bold py-3 px-8 rounded-xl hover:bg-indigo-700 transition shadow-lg active:scale-95 disabled:opacity-50">
+                        傳送留言到雲端
+                    </button>
+                </div>
+                <div id="statusMsg" class="mt-2 text-center text-sm hidden"></div>
+            </div>
+
+            <div id="messagesContainer" class="space-y-4">
+                <p class="text-center text-gray-400">正在安全連接雲端資料庫...</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-gray-900 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <p class="opacity-50 text-sm">&copy; 2025 Spencer CHANG. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK & Logic -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, onAuthStateChanged, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, query, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // 1. 初始化配置
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'spencer-intro-site';
+
+        let unsubscribeMessages = null;
+
+        // 2. 身份驗證流程 (修正權限問題的核心)
+        const initAuth = async () => {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+                console.log("身份驗證成功");
+            } catch (err) {
+                console.error("身份驗證失敗:", err);
+                document.getElementById('messagesContainer').innerHTML = '<p class="text-red-400 text-center">雲端服務連線失敗，請稍後再試。</p>';
+            }
+        };
+
+        // 3. 監聽驗證狀態，確保有 User 後才抓取資料
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                console.log("用戶已登入:", user.uid);
+                loadMessages();
+            } else {
+                console.log("等待登入...");
+            }
+        });
+
+        // 4. 加載留言邏輯
+        function loadMessages() {
+            if (!auth.currentUser) return; // 二次檢查
+
+            // 如果已有監聽器，先移除
+            if (unsubscribeMessages) unsubscribeMessages();
+
+            const msgRef = collection(db, 'artifacts', appId, 'public', 'data', 'messages');
+            
+            // 使用成功與錯誤回調
+            unsubscribeMessages = onSnapshot(msgRef, (snapshot) => {
+                const container = document.getElementById('messagesContainer');
+                container.innerHTML = '';
+                
+                const msgs = [];
+                snapshot.forEach(doc => {
+                    const data = doc.data();
+                    msgs.push({ id: doc.id, ...data });
+                });
+                
+                // 依時間排序 (最新在上方)
+                msgs.sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+
+                if (msgs.length === 0) {
+                    container.innerHTML = '<p class="text-center text-gray-400 italic">目前尚無留言，歡迎留下您的第一條訊息。</p>';
+                    return;
+                }
+
+                msgs.forEach(data => {
+                    const div = document.createElement('div');
+                    div.className = 'bg-white p-5 rounded-2xl shadow-sm border border-gray-100 animate-fade-in flex flex-col';
+                    const timeStr = data.createdAt ? new Date(data.createdAt.seconds * 1000).toLocaleString('zh-TW') : '傳送中...';
+                    div.innerHTML = `
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full text-sm">${data.name || '匿名訪客'}</span>
+                            <span class="text-[10px] text-gray-400 uppercase tracking-wider font-medium">${timeStr}</span>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">${data.message}</p>
+                    `;
+                    container.appendChild(div);
+                });
+            }, (error) => {
+                console.error("Firestore 監聽錯誤:", error);
+                if (error.code === 'permission-denied') {
+                    document.getElementById('messagesContainer').innerHTML = '<p class="text-amber-500 text-center text-sm">權限配置中，請重新整理頁面。</p>';
+                }
+            });
+        }
+
+        // 5. 發送留言邏輯
+        document.getElementById('sendBtn').onclick = async () => {
+            const user = auth.currentUser;
+            if (!user) {
+                showStatus("請稍等，正在重新連接雲端...", "text-amber-600");
+                await initAuth();
+                return;
+            }
+
+            const nameInput = document.getElementById('userName');
+            const msgInput = document.getElementById('userMsg');
+            const name = nameInput.value.trim();
+            const msg = msgInput.value.trim();
+            const btn = document.getElementById('sendBtn');
+
+            if (!msg) {
+                showStatus("請輸入留言內容", "text-red-500");
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerText = "傳送中...";
+
+            try {
+                const msgRef = collection(db, 'artifacts', appId, 'public', 'data', 'messages');
+                await addDoc(msgRef, {
+                    name: name || '匿名訪客',
+                    message: msg,
+                    uid: user.uid,
+                    createdAt: serverTimestamp()
+                });
+                
+                msgInput.value = '';
+                showStatus("留言已成功送達雲端！", "text-green-600");
+                
+                setTimeout(() => {
+                    btn.disabled = false;
+                    btn.innerText = "傳送留言到雲端";
+                }, 2000);
+            } catch (err) {
+                console.error("發送失敗:", err);
+                showStatus("傳送失敗，請檢查權限設定", "text-red-500");
+                btn.disabled = false;
+                btn.innerText = "重試傳送";
+            }
+        };
+
+        function showStatus(text, colorClass) {
+            const el = document.getElementById('statusMsg');
+            el.innerText = text;
+            el.className = `mt-2 text-center text-sm font-medium ${colorClass}`;
+            el.classList.remove('hidden');
+            setTimeout(() => el.classList.add('hidden'), 4000);
+        }
+
+        // 開始流程
+        initAuth();
+    </script>
+
+</body>
+</html>
